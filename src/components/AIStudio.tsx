@@ -29,10 +29,7 @@ export function AIStudio() {
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-primary/5 blur-[120px] rounded-full pointer-events-none" />
 
       <div className="mb-20">
-        <div className="inline-flex items-center gap-2 px-3 py-1 bg-primary/10 border border-primary/20 text-primary text-[10px] font-mono font-bold tracking-widest rounded-full mb-6">
-          <Sparkles size={12} />
-          SYSTEM CORE VERSION 1.1
-        </div>
+        <span className="editorial-label">04 — AI CAMPAIGN STUDIO</span>
         <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary mb-8 tracking-tightest">
           AI Campaign <span className="font-bold text-primary italic">Studio.</span>
         </h2>

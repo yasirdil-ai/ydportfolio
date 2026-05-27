@@ -38,18 +38,18 @@ export interface BlogPost {
 }
 
 export const METRICS: Metric[] = [
-  { value: "21,000+", label: "Qualified Leads", description: "Generated annually through integrated multi-channel campaigns." },
-  { value: "25%", label: "Enrolment Growth", description: "Year-on-year growth achieved for international education groups." },
-  { value: "35%", label: "Funnel Lift", description: "Uplift in qualified lead volume through strategic optimization." },
-  { value: "30%", label: "Lead Nurturing", description: "Improvement in conversion through advanced CRM architecture." },
-  { value: "40%", label: "Productivity Gain", description: "Through HubSpot automation and customized workflow implementation." },
-  { value: "12+", label: "Global Team", description: "Distributed marketing team led across UAE, Qatar, and Pakistan." },
-  { value: "AED 5M+", label: "Budget Managed", description: "Annual multi-million marketing expenditure handled with high ROI." },
-  { value: "60%", label: "Brand Visibility", description: "Uplift through new revenue and strategic storytelling channels." },
-  { value: "1M+", label: "Audience Reach", description: "People reached through multilingual communication campaigns." },
-  { value: "100K", label: "Viral Response", description: "Calls generated in 2 months through a viral public campaign." },
-  { value: "70%", label: "Traffic Growth", description: "Increase in site visits for high-profile digital campaigns." },
-  { value: "100+", label: "Event Activations", description: "High-visibility events and digital activations executed globally." },
+  { value: "21,000+", label: "Qualified Leads", description: "Qualified leads · Generated annually across an 11-school portfolio via integrated demand engines." },
+  { value: "25%", label: "Enrolment Growth", description: "Enrolment growth · Year-on-year, sustained across multi-market education groups." },
+  { value: "35%", label: "Funnel Lift", description: "Funnel lift · Improvement in qualified lead volume after CRM and scoring deployment." },
+  { value: "40%", label: "Team Productivity", description: "Team productivity · Recovered through HubSpot automation and workflow rebuilds." },
+  { value: "30%", label: "Nurture Conversion", description: "Nurture conversion · Lift after replacing manual follow-up with scored, segmented sequences." },
+  { value: "12+", label: "Distributed Team", description: "Distributed team · Led remotely across UAE, Qatar, and Pakistan." },
+  { value: "AED 5M+", label: "Annual Budget", description: "Annual budget · Managed against CPL and CPA targets with documented ROI." },
+  { value: "60%", label: "Brand Visibility", description: "Brand visibility · Amplified across digital and corporate channels through strategic storytelling systems." },
+  { value: "1M+", label: "Audience Reach", description: "Audience reach · Acquired through multilingual campaigns across multiple MENA markets." },
+  { value: "100K", label: "Viral Response", description: "Viral campaign response · Generated within 60 days via performance-led distribution loops." },
+  { value: "70%", label: "Traffic Growth", description: "Traffic growth · Sustained for elite sports and humanitarian advocacy brands." },
+  { value: "100+", label: "Event Activations", description: "Strategic activations · Executed globally to anchor physical and digital campaign rollouts." },
 ];
 
 export const EXPERIENCE: Experience[] = [
@@ -58,49 +58,49 @@ export const EXPERIENCE: Experience[] = [
     company: "International School Partnership",
     location: "Dubai",
     period: "2024 – Present",
-    summary: "Leading regional marketing strategy across international schools in UAE and Qatar. Focus on demand generation, brand strategy, CRM automation, and performance dashboards.",
+    summary: "Deployed a regional MarTech stack across 11 schools and led a 12-person distributed team — generating 21,000+ leads annually and 25% YoY enrolment growth.",
   },
   {
     role: "Head of Marketing & Admissions",
     company: "International Community Schools",
     location: "Abu Dhabi",
     period: "2024",
-    summary: "Owned marketing and admissions strategy across a multi-campus education group, driving enrolment growth and platform-wide CRM automation.",
+    summary: "Unified the CRM architecture across a multi-campus education group, driving a 30% nurture conversion lift and establishing real-time attribution loops.",
   },
   {
     role: "Corporate Marketing & Admissions Manager",
     company: "LEAMS Education Services",
     location: "Dubai",
     period: "2023 – 2024",
-    summary: "Led unified marketing execution across four campuses, delivering enrolment growth through digital-first campaigns and CRM pipeline management.",
+    summary: "Architected and executed digital-first parent acquisition funnels, delivering 15% YoY admissions lift and custom HubSpot reporting pipelines.",
   },
   {
     role: "Marketing Specialist",
     company: "Millennium Group",
     location: "UK / Dubai",
     period: "2022 – 2023",
-    summary: "Executed digital-first brand campaigns for FMCG clients, contributing to £1M+ in Q1 revenue through influencer and email marketing.",
+    summary: "Deployed multi-channel email automation and influencer marketing engines for high-volume FMCG brands, securing over £1M in Q1 revenue pipelines.",
   },
   {
     role: "Communication & Digital Campaign Expert",
     company: "Cesvi Fondazione Onlus",
     location: "Pakistan / Remote",
     period: "2020 – 2022",
-    summary: "Led EU-funded communication campaigns reaching 1M+ people, producing 100+ social and video content pieces.",
+    summary: "Deployed EU-funded risk communication campaigns and digital architectures, acquiring an audience of over 1M+ citizens with verifiable engagement metrics.",
   },
   {
     role: "Freelance Consultant",
     company: "Global Growth Projects",
     location: "Remote",
     period: "2018 – Present",
-    summary: "Delivered digital strategy and social growth projects for international organisations, sports brands, and advocacy campaigns.",
+    summary: "Embedded as a remote MarTech consultant for humanitarian and sports organizations globally, building social growth frameworks and delivering 70% organic traffic gains.",
   },
   {
     role: "Digital Campaign Coordinator",
     company: "Sustainable Development Policy Institute",
     location: "Pakistan",
     period: "2015 – 2018",
-    summary: "Executed 100+ digital activations and high-visibility events, supporting institutional visibility and policy communication.",
+    summary: "Managed digital advocacy systems and policy campaigns, executing over 100+ physical and digital policy activations with global stakeholder engagement.",
   },
 ];
 
@@ -108,52 +108,52 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     id: "cs1",
     title: "Regional Education Growth Engine",
-    challenge: "Managing growth across 11 international schools in UAE and Qatar.",
-    action: "Built integrated demand generation strategy, CRM workflows, and performance dashboards.",
-    result: "Generated 21,000+ leads annually, delivered 25% YoY enrolment growth, and 35% lift in lead quality.",
+    challenge: "11 international schools across UAE and Qatar with fragmented lead capture, manual admissions workflows, and no shared performance view.",
+    action: "Deployed a unified HubSpot architecture — lead scoring, automated nurture sequences, MQL-to-SQL handoffs — and built real-time dashboards across all 11 brands.",
+    result: "21,000+ qualified leads annually, 25% YoY enrolment growth, 35% lift in lead quality, CPL improving every quarter.",
     tools: ["HubSpot", "Zoho CRM", "GA4", "Looker Studio", "Google Ads", "Meta Ads"],
   },
   {
     id: "cs2",
     title: "CRM Automation & Lead Nurturing",
-    challenge: "Manual or fragmented lead management across education campuses.",
-    action: "Designed advanced HubSpot and Zoho CRM automation with lead scoring and auto-assignment.",
-    result: "Improved nurturing by 30%, productivity by 40%, and response time by 25%.",
+    challenge: "Multi-campus admissions teams running on spreadsheets, with leads cooling for days before first contact.",
+    action: "Architected HubSpot and Zoho automation: lead scoring, auto-assignment, SLA monitoring, and segmented nurture flows mapped to the parent decision journey.",
+    result: "30% nurture conversion lift, 40% team productivity gain, 25% faster response time.",
     tools: ["HubSpot", "Zoho CRM", "Salesforce", "Looker Studio"],
   },
   {
     id: "cs3",
     title: "Multi-Campus Admissions Growth",
-    challenge: "Growing admissions while maintaining distinct brand positioning.",
-    action: "Led multilingual content, paid digital, and admissions funnel optimization.",
-    result: "15% YoY admissions growth and 12% enrolment increase through digital-first campaigns.",
+    challenge: "Six campuses, three curricula, one budget — and pressure to grow admissions without diluting distinct brand positions.",
+    action: "Deployed campus-specific funnels with shared infrastructure: multilingual paid digital, conversion-optimised landing pages, and a centralised attribution model.",
+    result: "15% YoY admissions lift and 12% enrolment growth in the first cycle.",
     tools: ["Meta Ads", "LinkedIn Ads", "Content Strategy", "Funnel Optimization"],
   },
   {
     id: "cs4",
-    title: "Viral Public Campaign",
-    challenge: "Drive rapid public action and awareness through digital-first execution.",
-    action: "Led influencer-style messaging and performance-led distribution strategy.",
-    result: "Generated 100K calls in 2 months and achieved national Twitter trending reach.",
+    title: "Viral Public Health Campaign",
+    challenge: "Government partner needed mass public response on a 60-day deadline with limited paid budget.",
+    action: "Led influencer-anchored content strategy, performance-led distribution, and a creator amplification loop built for organic reach.",
+    result: "100K calls inside 2 months, national Twitter trend, full reach target delivered.",
     tools: ["Influencer Marketing", "Social Strategy", "Viral Loops"],
   },
   {
     id: "cs5",
-    title: "Freelance Growth Portfolio",
-    challenge: "Support global organizations with digital strategy and execution.",
-    action: "Delivered consulting for humanitarian, sports, and advocacy brands.",
-    result: "70% increase in site visits (100K+ new visitors) for a sports brand and 70% audience growth.",
+    title: "International Consultancy Portfolio",
+    challenge: "Global organisations — humanitarian, sports, advocacy — needing digital scale-up without internal MarTech.",
+    action: "Embedded as remote strategist; built campaign systems, social architecture, and measurement frameworks.",
+    result: "70% audience growth for an advocacy alliance, 70% traffic lift and 100K new visitors for a sports brand, €27K EU campaign reaching 1M+ people.",
     tools: ["Digital Strategy", "Campaign Execution", "Brand Growth"],
   },
 ];
 
 export const SERVICES: Service[] = [
-  { title: "Fractional Head of Marketing", forWho: "Founders & Boards", outcome: "Executive leadership without full-time overhead." },
-  { title: "Demand Generation Strategy", forWho: "Sales-led B2B & Education", outcome: "A repeatable engine for MQLs and SQLs." },
-  { title: "CRM & Funnel Automation", forWho: "Operations Teams", outcome: "40% productivity gains and seamless lead flow." },
-  { title: "EdTech Growth Strategy", forWho: "Startups & Scaleups", outcome: "Market entry and customer acquisition playbooks." },
-  { title: "Performance Dashboards", forWho: "CMOs & Stakeholders", outcome: "Real-time visibility into ROI and campaign health." },
-  { title: "Brand Storytelling", forWho: "Heritage & Mission-led Brands", outcome: "Distinctive positioning that cuts through noise." },
+  { title: "Fractional Head of Marketing", forWho: "Founders & Boards", outcome: "Senior leadership embedded inside your team — without the full-time cost." },
+  { title: "Demand Generation Engine", forWho: "Sales-led B2B & Education", outcome: "A documented, compounding pipeline from MQL to closed revenue." },
+  { title: "HubSpot & CRM Architecture", forWho: "Operations Teams", outcome: "A production-grade MarTech stack your team actually uses." },
+  { title: "EdTech & Education Growth", forWho: "Startups & Scaleups", outcome: "Acquisition playbooks built for parent and student decision journeys." },
+  { title: "Performance Dashboards & RevOps", forWho: "CMOs & Stakeholders", outcome: "Real-time visibility from ad click to enrolment." },
+  { title: "AI Workflow Deployment", forWho: "High-Growth Marketing Ops", outcome: "Practical AI inside your marketing ops — scoring, segmentation, content generation." },
 ];
 
 export const TECH_STACK = [
@@ -176,7 +176,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "blog-1",
     title: "Why Most Education Marketing Fails Without CRM and Automation",
-    excerpt: "Most education brands do not have a lead problem. They have a systems problem. Here’s why CRM architecture and automation are becoming the foundation of modern enrolment growth.",
+    excerpt: "Why are your paid ad budgets growing while admissions remain flat? The breakdown isn't your lead volume—it's a fragmented CRM system losing prospects in the cracks.",
     readingTime: "6 min read",
     tags: ["Growth Marketing", "CRM & Automation"],
     date: "May 2026",
@@ -223,7 +223,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "blog-2",
     title: "What International Schools Can Learn From Growth Startups",
-    excerpt: "The fastest-growing education brands no longer market like traditional institutions. They operate like growth companies with data-driven funnels, storytelling, and performance systems.",
+    excerpt: "How can resource-constrained schools compete against institutional networks? Traditional branding is failing; families evaluate enrolments exactly like growth products.",
     readingTime: "5 min read",
     tags: ["Education Marketing", "Growth Marketing"],
     date: "April 2026",
@@ -334,7 +334,7 @@ export const BLOG_POSTS: BlogPost[] = [
   {
     id: "blog-3",
     title: "Building High-Performance Marketing Teams Across MENA",
-    excerpt: "Regional growth requires more than execution. It requires cultural intelligence, operational clarity, and leadership systems that scale across markets.",
+    excerpt: "Why do cross-market campaigns that work beautifully in London and Dubai fall completely flat in Riyadh? The missing link is cultural translation at the operational layer.",
     readingTime: "7 min read",
     tags: ["Leadership", "MENA Strategy"],
     date: "March 2026",
@@ -421,6 +421,49 @@ export const BLOG_POSTS: BlogPost[] = [
 
       <div class="cta-box mt-12 p-8 bg-primary/5 border border-primary/20 rounded-lg">
         <p class="font-serif italic text-lg text-white">Interested in growth strategy, CRM transformation, or marketing leadership? Let’s connect.</p>
+      </div>
+    `
+  },
+  {
+    id: "blog-4",
+    title: "The Last-Mile Problem in MarTech (and Why AI Makes It Worse)",
+    excerpt: "Why does buying more software and AI tools actually slow your pipeline down? The friction is almost never the software—it is the last mile of human and workflow operational alignment.",
+    readingTime: "8 min read",
+    tags: ["AI Operations", "MarTech Implementation"],
+    date: "May 2026",
+    content: `
+      <p>A high-performance CRM or automation engine is only as strong as its weakest manual workflow connection. Most CRM and AI software rollouts fail not because of features, but because of incomplete cross-departmental alignment.</p>
+      
+      <p>Organizations buy expensive marketing/sales technology thinking it will solve structural efficiency gaps. Then they stack generative AI on top of it, creating a deluge of automated outreach that lacks focus, turning prospects off and overwhelming admissions or sales reps.</p>
+
+      <h3>Buying Tools vs. Deploying Solutions</h3>
+      <p>The tool itself represents only 20% of the value. The remaining 80% is the integration logic, SLA validation, behavior-based trigger groups, and real-time operational feedback networks.</p>
+      
+      <h3>Solving the Attribution Gap</h3>
+      <p>Without full-funnel closed-loop tracking, AI personalization is operating in pitch dark. Only when we link digital touchpoints directly to final enrollment contracts can systems begin to self-optimize and deliver real-world ROI.</p>
+
+      <div class="cta-box mt-12 p-8 bg-primary/5 border border-primary/20 rounded-lg">
+        <p class="font-serif italic text-lg text-white">Let’s discuss your CRM architecture or MarTech deployment. Set up a consultation.</p>
+      </div>
+    `
+  },
+  {
+    id: "blog-5",
+    title: "Building a Distributed Marketing Team That Actually Ships",
+    excerpt: "Why do remote marketing departments default to vanity checklists instead of revenue? It takes more than Slack and Jira to bridge operational alignment across multiple time zones.",
+    readingTime: "6 min read",
+    tags: ["Leadership", "Remote Operations"],
+    date: "April 2026",
+    content: `
+      <p>Setting up a distributed marketing operational model requires decoupling synchronous meetings from execution loops. Traditional physical office paradigms simply do not survive crossing multiple regional timezones.</p>
+
+      <p>To scale, remote structures must establish absolute, verifiable single points of truth for task specs, metrics reporting, and brand guidelines, replacing continuous text updates with asynchronous, video-based walk-throughs.</p>
+
+      <h3>Velocity over Bureaucracy</h3>
+      <p>By defining standard execution protocols for campaign launches—such as template sets, tag standards, and automated proofing—remote teams double actual shipping output while conserving operational energy.</p>
+
+      <div class="cta-box mt-12 p-8 bg-primary/5 border border-primary/20 rounded-lg">
+        <p class="font-serif italic text-lg text-white">Interested in scaling distributed operations? Let's connect.</p>
       </div>
     `
   }

@@ -17,7 +17,7 @@ import { Section, Button } from "./components/UI";
 import { motion, useScroll, useSpring, AnimatePresence } from "motion/react";
 import summaryImage from "./assets/images/regenerated_image_1778338448863.png";
 import { useState } from "react";
-import { ZoomIn, ZoomOut, Maximize2, Loader2, Info } from "lucide-react";
+import { ZoomIn, ZoomOut, Maximize2, Loader2, Info, Linkedin, Mail } from "lucide-react";
 
 import { Insights } from "./components/Insights";
 
@@ -55,11 +55,11 @@ export default function App() {
           {/* Decorative Grid Accent */}
           <div className="absolute top-0 right-0 w-32 h-32 opacity-10 animate-grid pointer-events-none" />
 
-          <span className="editorial-label mb-12">// STRATEGIC POSITIONING</span>
+          <span className="editorial-label mb-12">01 — STRATEGIC POSITIONING</span>
           <div className="grid md:grid-cols-12 gap-12 items-start">
             <div className="md:col-span-8">
-              <h2 className="text-4xl md:text-6xl font-display font-light text-text-primary leading-tight mb-12 tracking-tight">
-                <span className="font-bold text-primary italic">Yasir Dil</span> is a senior marketing leader with <span className="font-bold underline decoration-primary/20 underline-offset-[12px] decoration-4">11+ years</span> of building growth engines for global knowledge brands.
+              <h2 className="text-3xl md:text-5xl font-display font-light text-text-primary leading-tight mb-12 tracking-tight">
+                <span className="font-bold text-primary italic">Yasir Dil</span> is an AI Marketing Deployment Lead with <span className="font-bold underline decoration-primary/20 underline-offset-[12px] decoration-4">13+ years</span> of embedding inside global education and knowledge brands — architecting HubSpot infrastructure, automated nurture funnels, and performance marketing pipelines that convert.
               </h2>
               <div className="flex flex-col sm:flex-row gap-10 items-start">
                 <div className="flex-shrink-0 w-28 h-28 rounded-2xl overflow-hidden border border-border-subtle p-1 hover:border-primary/30 transition-all duration-500 group">
@@ -72,8 +72,8 @@ export default function App() {
                     />
                   </div>
                 </div>
-                <p className="text-xl md:text-2xl text-text-secondary leading-relaxed font-light italic border-l-2 border-primary/20 pl-8">
-                  Architecting <span className="text-text-primary font-medium">high-performance ecosystems</span> across UK, Italy, UAE, Qatar, KSA and Pakistan.
+                <p className="text-lg md:text-xl text-text-secondary leading-relaxed font-light border-l-2 border-primary/20 pl-8">
+                  Architecting <span className="text-text-primary font-medium">high-performance ecosystems</span> and remote revenue pipelines across UAE, Qatar, KSA, UK, Italy, and Pakistan.
                 </p>
               </div>
             </div>
@@ -110,14 +110,13 @@ export default function App() {
         <CaseStudies />
         <ExperienceTimeline />
         <Insights />
-        
-        {/* CV Embed Section */}
+             {/* CV Embed Section */}
         <Section id="cv" className="border-t border-border-subtle">
           <div className="mb-24 px-6 md:px-0 flex flex-col md:flex-row md:items-end justify-between gap-8">
             <div className="max-w-xl">
-              <span className="editorial-label">Credentials</span>
-              <h2 className="text-5xl md:text-6xl font-serif italic text-text-primary mb-6">
-                Curriculum <span className="text-primary font-normal not-italic">Vitae</span>
+              <span className="editorial-label">07 — CURRICULUM VITAE</span>
+              <h2 className="text-5xl md:text-6xl font-display font-light text-text-primary mb-6 tracking-tight">
+                Curriculum <span className="text-primary font-bold italic font-serif">Vitae</span>
               </h2>
               <p className="text-text-secondary text-sm font-light leading-relaxed">
                 Live document reflecting the latest strategic marketing leadership achievements and certifications.
@@ -202,7 +201,7 @@ export default function App() {
           <div className="mt-12 flex justify-center gap-4">
              <Button variant="outline" href="https://docs.google.com/document/d/e/2PACX-1vR9BFSuk1DU1-LkvS2tcls-R0fZxHh0BTElJNgSApgoXoz5GfYjIxnQxK3I_yYyNA/pub" className="h-14">
                 Open in Full Window
-             </Button>
+              </Button>
           </div>
         </Section>
 
@@ -210,6 +209,34 @@ export default function App() {
         <TechAndEducation />
         <Contact />
       </main>
+      <GlobalFooter />
     </div>
+  );
+}
+
+function GlobalFooter() {
+  return (
+    <footer className="border-t border-border-subtle bg-background py-16 px-6 md:px-12 relative z-10">
+      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-[11px] font-mono uppercase tracking-[0.2em] text-text-secondary/60">
+        <div className="flex flex-col gap-2 items-center md:items-start text-center md:text-left">
+          <span className="font-serif italic text-2xl text-text-primary capitalize font-normal tracking-wide">Yasir Dil</span>
+          <span className="text-[10px] font-mono tracking-widest text-text-secondary/40">AI Marketing Deployment Lead</span>
+        </div>
+        
+        <div className="flex gap-8 text-text-secondary">
+          <a href="https://www.linkedin.com/in/yasirdil" target="_blank" rel="noreferrer" className="hover:text-primary transition-colors flex items-center gap-2">
+            <Linkedin size={14} /> LINKEDIN
+          </a>
+          <a href="mailto:ydnkonline@gmail.com" className="hover:text-primary transition-colors flex items-center gap-2">
+            <Mail size={14} /> EMAIL
+          </a>
+        </div>
+        
+        <div className="flex flex-col gap-1 items-center md:items-end text-center md:text-right">
+          <span>Built in Dubai, deployed globally</span>
+          <span className="text-[9px] text-text-secondary/30">OPERATIONAL PROTOCOL V1.1 // STABLE</span>
+        </div>
+      </div>
+    </footer>
   );
 }

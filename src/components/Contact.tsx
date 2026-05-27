@@ -10,7 +10,7 @@ export function ExperienceTimeline() {
     <Section id="experience" className="relative border-t border-border-subtle bg-surface/5">
       <div className="mb-24 flex justify-between items-end">
         <div className="max-w-xl">
-          <span className="editorial-label">// CAREER_TRAJECTORY</span>
+          <span className="editorial-label">07 — CAREER TRAJECTORY</span>
           <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary tracking-tightest">
             Work <span className="font-bold text-primary italic">Architecture.</span>
           </h2>
@@ -66,7 +66,7 @@ export function Services() {
     <Section id="services" className="border-t border-border-subtle bg-background">
       <div className="mb-24 flex justify-between items-end">
         <div className="max-w-xl">
-          <span className="editorial-label">// ENGAGEMENT_MODELS</span>
+          <span className="editorial-label">09 — STRATEGIC CONSULTANCY</span>
           <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary tracking-tightest leading-none">
             Strategic <br/> <span className="font-bold text-primary italic">Consultancy.</span>
           </h2>
@@ -143,7 +143,7 @@ export function TechAndEducation() {
     <Section className="border-t border-border-subtle bg-surface/5">
       <div className="grid lg:grid-cols-12 gap-24">
         <div className="lg:col-span-7">
-          <span className="editorial-label">// TECH_STACK_INVENTORY</span>
+          <span className="editorial-label">10 — TECH STACK INVENTORY</span>
           <h2 className="text-4xl md:text-6xl font-display font-light text-text-primary mb-16 tracking-tight">Modern <span className="font-bold text-primary">Stack.</span></h2>
           <div className="grid grid-cols-2 md:grid-cols-3 gap-x-8 gap-y-10">
             {TECH_STACK.slice(0, 18).map(tech => (
@@ -155,7 +155,7 @@ export function TechAndEducation() {
           </div>
         </div>
         <div className="lg:col-span-5">
-          <span className="editorial-label">// CREDENTIALS</span>
+          <span className="editorial-label">10 — CREDENTIALS LOG</span>
           <h2 className="text-4xl md:text-6xl font-display font-light text-text-primary mb-16 tracking-tight">Academic <span className="font-bold text-primary">Log.</span></h2>
           <div className="space-y-12">
             {EDUCATION.map((edu, index) => (
@@ -234,7 +234,7 @@ export function Contact() {
               </div>
             </div>
             <div>
-               <span className="editorial-label mb-4">// NEURAL_UP_LINK</span>
+               <span className="editorial-label mb-4">11 — CONNECTION GATEWAY</span>
                <h2 className="text-6xl md:text-7xl font-display font-light text-text-primary leading-[0.8] tracking-tightest">Let's <br/> <span className="text-primary font-bold italic">Connect.</span></h2>
             </div>
           </div>
@@ -370,7 +370,7 @@ export function Contact() {
                   {status === 'sending' ? "PROCESSING TRANS..." : "EXECUTE ENQUIRY"}
                 </Button>
                 
-                <div className="flex justify-between items-center text-[8px] font-mono text-text-secondary/30 uppercase tracking-[0.3em]">
+                 <div className="flex justify-between items-center text-[8px] font-mono text-text-secondary/30 uppercase tracking-[0.3em]">
                    <span>System Secure // 256-bit</span>
                    <span>YDNK_OPS_LOG_ACTIVE</span>
                 </div>
@@ -379,19 +379,6 @@ export function Contact() {
           </AnimatePresence>
         </div>
       </div>
-
-      <footer className="mt-40 pt-16 border-t border-border-subtle flex flex-col md:flex-row items-center justify-between gap-12 text-[10px] font-mono uppercase tracking-[0.3em] font-bold text-text-secondary/30">
-        <div className="flex items-center gap-6">
-           <div className="w-3 h-3 bg-primary/20 rounded-full animate-pulse" />
-           <span>© 2026 Yasir Dil · Strategic Operating System V1.1</span>
-        </div>
-        <div className="flex gap-12">
-          <span className="hover:text-primary transition-colors cursor-default">MENA</span>
-          <span className="hover:text-primary transition-colors cursor-default">EMEA</span>
-          <span className="hover:text-primary transition-colors cursor-default">AMER</span>
-          <span className="hover:text-primary transition-colors cursor-default">APAC</span>
-        </div>
-      </footer>
     </Section>
   );
 }

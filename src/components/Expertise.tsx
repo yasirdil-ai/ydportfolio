@@ -57,7 +57,7 @@ export function Expertise() {
       
       <div className="mb-24 flex justify-between items-end">
         <div className="max-w-xl">
-          <span className="editorial-label">// SYSTEM_CAPABILITIES</span>
+          <span className="editorial-label">03 — DEPLOYMENT CAPABILITIES</span>
           <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary tracking-tightest">
             Strategic <span className="font-bold text-primary italic">Architecture.</span>
           </h2>

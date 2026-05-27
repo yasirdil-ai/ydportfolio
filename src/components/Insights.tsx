@@ -162,7 +162,7 @@ export function Insights() {
     <Section id="insights" className="border-t border-border-subtle bg-surface/5">
       <div className="mb-24 flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
         <div className="max-w-2xl">
-          <span className="editorial-label">// INTEL_LEDGER</span>
+          <span className="editorial-label">08 — STRATEGIC INTELLIGENCE</span>
           <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary mb-8 tracking-tightest leading-none">
             Strategic <br/> <span className="font-bold text-primary italic">Intelligence.</span>
           </h2>
@@ -177,7 +177,7 @@ export function Insights() {
               </div>
               <div>
                  <div className="text-[10px] font-mono text-text-secondary uppercase tracking-widest">Active Archives</div>
-                 <div className="text-lg font-display font-bold text-text-primary">003 POSTS</div>
+                 <div className="text-lg font-display font-bold text-text-primary">{BLOG_POSTS.length} LOG ENTRIES</div>
               </div>
            </div>
         </div>
