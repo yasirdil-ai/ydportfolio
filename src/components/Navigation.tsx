@@ -3,7 +3,7 @@ import { Download, Mail, Linkedin, MapPin, ArrowRight, Menu, X, Sun, Moon } from
 import { useState, useEffect } from "react";
 import { Button, Section } from "./UI";
 import { AnimatedCounter } from "./Achievements";
-import heroImage from "../assets/images/regenerated_image_1778338447248.png";
+import heroImage from "../assets/images/yasir_dil_portrait_1780308336658.png";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -260,6 +260,7 @@ export function Hero() {
                 src={heroImage} 
                 alt="Yasir Dil, Growth Strategist" 
                 className="w-full h-full object-cover dark:grayscale-[0.2] group-hover:scale-105 transition-all duration-1000"
+                referrerPolicy="no-referrer"
               />
               
               {/* Overlay Terminal */}

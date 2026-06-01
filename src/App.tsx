@@ -15,7 +15,7 @@ import { AIStudio } from "./components/AIStudio";
 import { ExperienceTimeline, Services, TechAndEducation, Contact } from "./components/Contact";
 import { Section, Button } from "./components/UI";
 import { motion, useScroll, useSpring, AnimatePresence } from "motion/react";
-import summaryImage from "./assets/images/regenerated_image_1778338448863.png";
+import summaryImage from "./assets/images/yasir_dil_portrait_1780308336658.png";
 import { useState } from "react";
 import { ZoomIn, ZoomOut, Maximize2, Loader2, Info, Linkedin, Mail } from "lucide-react";
 
@@ -69,6 +69,7 @@ export default function App() {
                       alt="Yasir Dil Profile Photo" 
                       className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                       loading="lazy"
+                      referrerPolicy="no-referrer"
                     />
                   </div>
                 </div>

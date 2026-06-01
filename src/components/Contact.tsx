@@ -3,7 +3,7 @@ import { motion, AnimatePresence } from "motion/react";
 import { EXPERIENCE, SERVICES, TECH_STACK, EDUCATION } from "../data";
 import { Section, Button } from "./UI";
 import { Briefcase, Layers, Zap, GraduationCap, Mail, Phone, MapPin, Linkedin, Send, ArrowRight, CheckCircle2, AlertCircle } from "lucide-react";
-import summaryImage from "../assets/images/regenerated_image_1778338448863.png";
+import summaryImage from "../assets/images/yasir_dil_portrait_1780308336658.png";
 
 export function ExperienceTimeline() {
   return (
@@ -229,6 +229,7 @@ export function Contact() {
                     alt="Yasir Dil avatar" 
                     className="w-full h-full object-cover group-hover:scale-110 transition-transform"
                     loading="lazy"
+                    referrerPolicy="no-referrer"
                   />
                 </div>
               </div>
