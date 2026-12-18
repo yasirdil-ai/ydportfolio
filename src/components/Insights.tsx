@@ -178,7 +178,7 @@ export function Insights() {
     <Section id="insights" className="border-t border-border-subtle bg-surface/5">
       <div className="mb-24 flex flex-col md:flex-row justify-between items-start md:items-end gap-12">
         <div className="max-w-2xl">
-          <span className="editorial-label">08 — WRITING &amp; NOTES</span>
+          <span className="editorial-label">11 — WRITING &amp; NOTES</span>
           <h2 className="text-5xl md:text-7xl font-display font-light text-text-primary mb-8 tracking-tightest leading-none">
             Notes &amp; <br /> <span className="font-bold text-primary italic">Writing.</span>
           </h2>

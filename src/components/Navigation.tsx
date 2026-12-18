@@ -1,8 +1,7 @@
 import { motion, AnimatePresence } from "motion/react";
-import { Menu, X, Sun, Moon } from "lucide-react";
+import { Menu, X, Sun, Moon, Download, Linkedin, Mail } from "lucide-react";
 import { useState, useEffect } from "react";
 import { Button, Section } from "./UI";
-import { AnimatedCounter } from "./Achievements";
 import heroImage from "../assets/images/yasir_dil_portrait_1780308336658.png";
 
 export function Navbar() {
@@ -44,8 +43,8 @@ export function Navbar() {
 
   const navLinks = [
     { name: "Work", href: "#featured-case" },
-    { name: "AI in Work", href: "#ai-studio" },
     { name: "Experience", href: "#experience" },
+    { name: "CV", href: "#cv" },
     { name: "Writing", href: "#insights" },
     { name: "Contact", href: "#contact" },
   ];
@@ -160,7 +159,7 @@ export function Navbar() {
                   className="w-full h-16 text-sm tracking-[0.2em]"
                   href="mailto:ydnkonline@gmail.com"
                 >
-                  GET IN TOUCH
+                  EMAIL ME
                 </Button>
               </motion.div>
             </div>
@@ -180,7 +179,7 @@ export function Navbar() {
 export function Hero() {
   return (
     <Section
-      className="min-h-screen flex items-center pt-52 pb-40 overflow-hidden tech-hero-bg"
+      className="min-h-screen flex items-center pt-52 pb-32 overflow-hidden tech-hero-bg"
       containerClassName="relative z-10"
     >
       {/* Positioning pill floating in the hero section */}
@@ -222,24 +221,35 @@ export function Hero() {
             </p>
 
             <div className="flex flex-wrap gap-4 items-center">
-              <Button href="#case-studies" className="h-14 px-10 rounded-xs shadow-lg shadow-primary/20">
-                View case studies &rarr;
+              <Button href="#cv" className="h-14 px-8 rounded-xs shadow-lg shadow-primary/20">
+                <Download size={14} /> Download CV
               </Button>
-              <Button variant="outline" href="#cv" className="h-14 px-10 rounded-xs">
-                View CV
+              <Button
+                variant="outline"
+                href="https://www.linkedin.com/in/yasirdil"
+                className="h-14 px-8 rounded-xs"
+              >
+                <Linkedin size={14} /> LinkedIn
+              </Button>
+              <Button
+                variant="outline"
+                href="mailto:ydnkonline@gmail.com"
+                className="h-14 px-8 rounded-xs"
+              >
+                <Mail size={14} /> Email
               </Button>
             </div>
 
-            {/* Live counters */}
+            {/* Instant Hero Counters */}
             <div className="grid grid-cols-3 gap-6 pt-10 border-t border-border-subtle mt-10">
               {[
                 { value: "21,000+", label: "Qualified Enquiries / Yr" },
-                { value: "11 / 8", label: "Schools / Brands" },
+                { value: "11/8", label: "Schools / Brands" },
                 { value: "16,000+", label: "Students" },
               ].map((item, idx) => (
                 <div key={idx} className="space-y-1">
-                  <div className="text-3xl md:text-5xl font-mono font-bold text-primary tracking-tighter">
-                    <AnimatedCounter value={item.value} />
+                  <div className="text-3xl md:text-5xl font-mono font-bold text-primary tracking-tighter tabular-nums">
+                    {item.value}
                   </div>
                   <div className="text-[9px] font-mono uppercase tracking-widest text-text-secondary/60">
                     {item.label}
@@ -323,3 +333,22 @@ export function Hero() {
     </Section>
   );
 }
+
+export function OpenToStrip() {
+  return (
+    <div className="relative z-10 border-y border-border-subtle bg-surface/60 backdrop-blur-md px-6 md:px-12 lg:px-24 py-5">
+      <div className="max-w-7xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
+        <div className="flex items-center gap-3">
+          <span className="w-2 h-2 rounded-full bg-primary flex-shrink-0 animate-pulse" />
+          <span className="text-[10px] font-mono font-bold uppercase tracking-[0.25em] text-primary">
+            Open to
+          </span>
+        </div>
+        <p className="text-xs md:text-sm font-medium text-text-primary leading-relaxed">
+          Open to Marketing Director / Head of Marketing roles — UAE · New Zealand · United Kingdom (visa sponsorship required for NZ/UK)
+        </p>
+      </div>
+    </div>
+  );
+}
+

@@ -111,7 +111,7 @@ export function CurriculumVitae() {
     <Section id="cv" className="border-t border-border-subtle">
       <div className="mb-16 px-6 md:px-0 flex flex-col md:flex-row md:items-end justify-between gap-8">
         <div className="max-w-xl">
-          <span className="editorial-label">CURRICULUM VITAE</span>
+          <span className="editorial-label">08 — CURRICULUM VITAE</span>
           <h2 className="text-5xl md:text-6xl font-display font-light text-text-primary mb-6 tracking-tight">
             Curriculum <span className="text-primary font-bold italic font-serif">Vitae</span>
           </h2>

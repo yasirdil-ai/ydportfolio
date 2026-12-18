@@ -3,16 +3,17 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-import { Navbar, Hero } from "./components/Navigation";
+import { Navbar, Hero, OpenToStrip } from "./components/Navigation";
 import { Metrics, CaseStudies, FeaturedCaseStudy } from "./components/Achievements";
 import { Expertise } from "./components/Expertise";
 import { AIStudio } from "./components/AIStudio";
 import { ExperienceTimeline, Services, TechAndEducation, Contact } from "./components/Contact";
 import { CurriculumVitae } from "./components/CurriculumVitae";
-import { Section } from "./components/UI";
+import { BeyondWork } from "./components/BeyondWork";
+import { Section, Button } from "./components/UI";
 import { motion, useScroll, useSpring } from "motion/react";
 import summaryImage from "./assets/images/yasir_dil_portrait_1780308336658.png";
-import { Info, Linkedin, Mail } from "lucide-react";
+import { Info, Download, Linkedin, Mail } from "lucide-react";
 
 import { Insights } from "./components/Insights";
 
@@ -36,9 +37,9 @@ export default function App() {
 
       <main>
         <Hero />
-        <Metrics />
+        <OpenToStrip />
 
-        {/* About Summary Section */}
+        {/* 01 — Overview */}
         <Section
           id="summary"
           className="border-t border-border-subtle overflow-hidden"
@@ -111,17 +112,43 @@ export default function App() {
           </div>
         </Section>
 
-        <AIStudio />
+        {/* 02 — Key Numbers */}
+        <Metrics />
+
+        {/* 03 — What I Do */}
         <Expertise />
+
+        {/* 04 — AI in Everyday Work */}
+        <AIStudio />
+
+        {/* 05 — Featured Work */}
         <FeaturedCaseStudy />
+
+        {/* 06 — Selected Work */}
         <CaseStudies />
+
+        {/* 07 — Career */}
         <ExperienceTimeline />
-        <Insights />
+
+        {/* 08 — Curriculum Vitae */}
         <CurriculumVitae />
+
+        {/* 09 — How I Can Help */}
         <Services />
+
+        {/* 10 — Tools, Education & Languages */}
         <TechAndEducation />
+
+        {/* 11 — Writing & Notes */}
+        <Insights />
+
+        {/* 12 — Beyond Work */}
+        <BeyondWork />
+
+        {/* 13 — Contact */}
         <Contact />
       </main>
+
       <GlobalFooter />
     </div>
   );
@@ -130,8 +157,8 @@ export default function App() {
 function GlobalFooter() {
   return (
     <footer className="border-t border-border-subtle bg-background py-16 px-6 md:px-12 relative z-10">
-      <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-8 text-[11px] font-mono uppercase tracking-[0.2em] text-text-secondary/60">
-        <div className="flex flex-col gap-2 items-center md:items-start text-center md:text-left">
+      <div className="max-w-7xl mx-auto flex flex-col lg:flex-row items-center justify-between gap-8 text-[11px] font-mono uppercase tracking-[0.2em] text-text-secondary/60">
+        <div className="flex flex-col gap-2 items-center lg:items-start text-center lg:text-left">
           <span className="font-serif italic text-2xl text-text-primary capitalize font-normal tracking-wide">
             Yasir Dil
           </span>
@@ -140,24 +167,27 @@ function GlobalFooter() {
           </span>
         </div>
 
-        <div className="flex gap-8 text-text-secondary">
-          <a
+        <div className="flex flex-wrap items-center justify-center gap-3">
+          <Button href="#cv" className="h-11 px-6 rounded-xs">
+            <Download size={13} /> Download CV
+          </Button>
+          <Button
+            variant="outline"
             href="https://www.linkedin.com/in/yasirdil"
-            target="_blank"
-            rel="noreferrer"
-            className="hover:text-primary transition-colors flex items-center gap-2"
+            className="h-11 px-6 rounded-xs"
           >
-            <Linkedin size={14} /> LINKEDIN
-          </a>
-          <a
+            <Linkedin size={13} /> LinkedIn
+          </Button>
+          <Button
+            variant="outline"
             href="mailto:ydnkonline@gmail.com"
-            className="hover:text-primary transition-colors flex items-center gap-2"
+            className="h-11 px-6 rounded-xs"
           >
-            <Mail size={14} /> EMAIL
-          </a>
+            <Mail size={13} /> Email
+          </Button>
         </div>
 
-        <div className="flex flex-col gap-1 items-center md:items-end text-center md:text-right">
+        <div className="flex flex-col gap-1 items-center lg:items-end text-center lg:text-right">
           <span>Dubai, UAE</span>
           <span className="text-[9px] text-text-secondary/30">
             Enrolment Growth · CRM &amp; Lifecycle · Demand Generation

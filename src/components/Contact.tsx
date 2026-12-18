@@ -1,5 +1,4 @@
-import React, { useState, useRef } from "react";
-import { motion, AnimatePresence } from "motion/react";
+import { motion } from "motion/react";
 import { EXPERIENCE, SERVICES, TECH_STACK, EDUCATION, LANGUAGES } from "../data";
 import { Section, Button } from "./UI";
 import {
@@ -12,8 +11,6 @@ import {
   MapPin,
   Linkedin,
   ArrowRight,
-  CheckCircle2,
-  AlertCircle,
 } from "lucide-react";
 import summaryImage from "../assets/images/yasir_dil_portrait_1780308336658.png";
 
@@ -159,8 +156,8 @@ export function Services() {
             <div className="text-2xl md:text-3xl font-display font-light text-left md:text-right max-w-sm ml-auto leading-[1.2] tracking-tight">
               &ldquo;14 years across education and NGOs — practical systems, strong editorial standards, and clear targets.&rdquo;
             </div>
-            <Button href="#contact" variant="secondary" className="h-16 px-14 group/btn">
-              GET IN TOUCH{" "}
+            <Button href="mailto:ydnkonline@gmail.com" variant="secondary" className="h-16 px-14 group/btn">
+              EMAIL ME{" "}
               <ArrowRight size={16} className="ml-4 group-hover/btn:translate-x-2 transition-transform" />
             </Button>
           </div>
@@ -172,7 +169,7 @@ export function Services() {
 
 export function TechAndEducation() {
   return (
-    <Section className="border-t border-border-subtle bg-surface/5">
+    <Section id="stack" className="border-t border-border-subtle bg-surface/5">
       <div className="grid lg:grid-cols-12 gap-24">
         <div className="lg:col-span-7">
           <span className="editorial-label">10 — TOOLS &amp; PLATFORMS</span>
@@ -192,7 +189,7 @@ export function TechAndEducation() {
         </div>
 
         <div className="lg:col-span-5">
-          <span className="editorial-label">10 — EDUCATION &amp; LANGUAGES</span>
+          <span className="editorial-label">EDUCATION &amp; LANGUAGES</span>
           <h2 className="text-4xl md:text-6xl font-display font-light text-text-primary mb-16 tracking-tight">
             Education &amp; <span className="font-bold text-primary">Languages.</span>
           </h2>
@@ -243,47 +240,10 @@ export function TechAndEducation() {
 }
 
 export function Contact() {
-  const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
-  const [errorMsg, setErrorMsg] = useState("");
-  const formRef = useRef<HTMLFormElement>(null);
-
-  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
-    setStatus("sending");
-    setErrorMsg("");
-
-    const formData = new FormData(e.currentTarget);
-    const payload = {
-      name: formData.get("name"),
-      email: formData.get("email"),
-      category: formData.get("category"),
-      message: formData.get("message"),
-    };
-
-    try {
-      const response = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(payload),
-      });
-
-      if (!response.ok) throw new Error("Failed to send");
-
-      setStatus("success");
-      formRef.current?.reset();
-
-      setTimeout(() => setStatus("idle"), 8000);
-    } catch (err) {
-      console.error(err);
-      setStatus("error");
-      setErrorMsg("Could not send your message. Please try again or email ydnkonline@gmail.com.");
-    }
-  };
-
   return (
     <Section id="contact" className="border-t border-border-subtle overflow-hidden bg-background">
-      <div className="grid lg:grid-cols-12 gap-24">
-        <div className="lg:col-span-5">
+      <div className="grid lg:grid-cols-12 gap-16 items-start">
+        <div className="lg:col-span-6">
           <div className="flex flex-col md:flex-row md:items-center gap-8 mb-12">
             <div className="relative group">
               <div className="absolute inset-0 bg-primary/20 blur-[20px] rounded-full opacity-0 group-hover:opacity-100 transition-opacity duration-700" />
@@ -300,19 +260,19 @@ export function Contact() {
               </div>
             </div>
             <div>
-              <span className="editorial-label mb-4">11 — CONTACT</span>
-              <h2 className="text-6xl md:text-7xl font-display font-light text-text-primary leading-[0.8] tracking-tightest">
+              <span className="editorial-label mb-4">13 — CONTACT</span>
+              <h2 className="text-6xl md:text-7xl font-display font-light text-text-primary leading-[0.85] tracking-tightest">
                 Let&apos;s <br /> <span className="text-primary font-bold italic">Talk.</span>
               </h2>
             </div>
           </div>
 
-          <p className="text-text-secondary mb-20 text-xl font-light leading-relaxed italic border-l-2 border-primary/20 pl-10 max-w-sm">
+          <p className="text-text-secondary mb-14 text-xl font-light leading-relaxed italic border-l-2 border-primary/20 pl-10 max-w-lg">
             Marketing Director / Head of Marketing based in Dubai. Get in touch about senior roles, enrolment growth, or CRM &amp; lifecycle projects.
           </p>
 
-          <div className="space-y-10 mb-24">
-            <a href="mailto:ydnkonline@gmail.com" className="flex items-center gap-8 group">
+          <div className="space-y-8">
+            <a href="mailto:ydnkonline@gmail.com" className="flex items-center gap-6 group">
               <div className="p-3 bg-surface border border-border-subtle rounded-xl text-text-secondary group-hover:bg-primary group-hover:text-background group-hover:border-primary transition-all duration-500">
                 <Mail size={18} />
               </div>
@@ -326,7 +286,7 @@ export function Contact() {
               </div>
             </a>
 
-            <a href="tel:+971501428596" className="flex items-center gap-8 group">
+            <a href="tel:+971501428596" className="flex items-center gap-6 group">
               <div className="p-3 bg-surface border border-border-subtle rounded-xl text-text-secondary group-hover:bg-primary group-hover:text-background group-hover:border-primary transition-all duration-500">
                 <Phone size={18} />
               </div>
@@ -340,7 +300,7 @@ export function Contact() {
               </div>
             </a>
 
-            <div className="flex items-center gap-8 group">
+            <div className="flex items-center gap-6">
               <div className="p-3 bg-surface border border-border-subtle rounded-xl text-text-secondary">
                 <MapPin size={18} />
               </div>
@@ -358,7 +318,7 @@ export function Contact() {
               href="https://www.linkedin.com/in/yasirdil"
               target="_blank"
               rel="noreferrer"
-              className="flex items-center gap-8 group"
+              className="flex items-center gap-6 group"
             >
               <div className="p-3 bg-surface border border-border-subtle rounded-xl text-text-secondary group-hover:bg-[#0077b5] group-hover:text-white group-hover:border-[#0077b5] transition-all duration-500">
                 <Linkedin size={18} />
@@ -373,175 +333,37 @@ export function Contact() {
               </div>
             </a>
           </div>
-
-          <div className="bg-surface/50 backdrop-blur-md p-10 border border-border-subtle rounded-3xl group">
-            <div className="flex justify-between items-center mb-8">
-              <h4 className="text-[10px] font-mono uppercase tracking-[0.4em] text-primary font-bold">
-                Quick Links
-              </h4>
-              <div className="w-8 h-px bg-border-subtle group-hover:w-16 group-hover:bg-primary transition-all duration-700" />
-            </div>
-            <div className="flex flex-wrap gap-x-8 gap-y-4">
-              <a
-                href="#metrics"
-                className="text-[10px] font-mono font-bold uppercase tracking-widest text-text-secondary hover:text-primary transition-colors"
-              >
-                Key Numbers
-              </a>
-              <a
-                href="#services"
-                className="text-[10px] font-mono font-bold uppercase tracking-widest text-text-secondary hover:text-primary transition-colors"
-              >
-                How I Help
-              </a>
-              <a
-                href="#ai-studio"
-                className="text-[10px] font-mono font-bold uppercase tracking-widest text-text-secondary hover:text-primary transition-colors"
-              >
-                AI in Work
-              </a>
-              <a
-                href="#contact"
-                className="text-[10px] font-mono font-bold uppercase tracking-widest text-primary"
-              >
-                Contact
-              </a>
-            </div>
-          </div>
         </div>
 
-        <div className="lg:col-span-7">
-          <AnimatePresence mode="wait">
-            {status === "success" ? (
-              <motion.div
-                key="success"
-                initial={{ opacity: 0, scale: 0.95 }}
-                animate={{ opacity: 1, scale: 1 }}
-                exit={{ opacity: 0, scale: 0.95 }}
-                className="bg-primary/5 p-20 border border-primary/20 flex flex-col items-center text-center justify-center h-full min-h-[600px] rounded-3xl backdrop-blur-xl"
+        <div className="lg:col-span-6">
+          <div className="bg-surface/60 backdrop-blur-xl p-10 md:p-16 border border-border-subtle rounded-3xl space-y-10">
+            <div className="space-y-4">
+              <span className="text-[10px] font-mono font-bold uppercase tracking-[0.3em] text-primary">
+                Direct Contact
+              </span>
+              <h3 className="text-3xl md:text-4xl font-display font-bold text-text-primary tracking-tight">
+                Send me an email directly.
+              </h3>
+              <p className="text-base text-text-secondary leading-relaxed font-light">
+                Open to Marketing Director / Head of Marketing roles — UAE · New Zealand · United Kingdom (visa sponsorship required for NZ/UK).
+              </p>
+            </div>
+
+            <div className="pt-2">
+              <Button
+                href="mailto:ydnkonline@gmail.com"
+                className="w-full sm:w-auto h-16 px-12 text-xs font-mono font-bold uppercase tracking-[0.3em]"
+                icon={<ArrowRight size={16} />}
               >
-                <div className="w-24 h-24 bg-primary/20 rounded-full flex items-center justify-center mb-10 text-primary">
-                  <CheckCircle2 size={48} />
-                </div>
-                <h3 className="text-4xl font-display font-bold text-text-primary mb-6 tracking-tight">
-                  Message Sent.
-                </h3>
-                <p className="text-text-secondary text-lg font-light italic max-w-sm leading-relaxed">
-                  Thank you for reaching out. I have received your message and will reply soon.
-                </p>
-                <div className="mt-16 h-px w-24 bg-primary/20" />
-              </motion.div>
-            ) : (
-              <motion.form
-                ref={formRef}
-                key="form"
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                className="bg-surface/50 backdrop-blur-xl p-12 md:p-20 border border-border-subtle space-y-12 rounded-3xl group relative overflow-hidden"
-                onSubmit={handleSubmit}
-              >
-                <div className="absolute top-0 right-0 w-24 h-24 bg-primary/5 blur-[40px] opacity-0 group-hover:opacity-100 transition-opacity duration-1000" />
+                <Mail size={16} /> Email me
+              </Button>
+            </div>
 
-                {status === "error" && (
-                  <div className="bg-red-500/10 border border-red-500/30 p-6 rounded-2xl flex items-center gap-4 text-red-500 text-xs font-mono font-bold">
-                    <AlertCircle size={20} />
-                    {errorMsg}
-                  </div>
-                )}
-
-                <div className="grid md:grid-cols-2 gap-12">
-                  <div className="space-y-4">
-                    <label className="text-[10px] font-mono font-bold uppercase tracking-[0.4em] text-text-secondary/50">
-                      Your Name
-                    </label>
-                    <input
-                      name="name"
-                      type="text"
-                      required
-                      disabled={status === "sending"}
-                      className="w-full bg-transparent border-b border-border-subtle py-6 text-text-primary text-xl font-display font-bold focus:border-primary focus:text-primary outline-hidden transition-all disabled:opacity-50 tracking-tight"
-                      placeholder="Your Name"
-                    />
-                  </div>
-                  <div className="space-y-4">
-                    <label className="text-[10px] font-mono font-bold uppercase tracking-[0.4em] text-text-secondary/50">
-                      Email Address
-                    </label>
-                    <input
-                      name="email"
-                      type="email"
-                      required
-                      disabled={status === "sending"}
-                      className="w-full bg-transparent border-b border-border-subtle py-6 text-text-primary text-xl font-display font-bold focus:border-primary focus:text-primary outline-hidden transition-all disabled:opacity-50 tracking-tight"
-                      placeholder="name@company.com"
-                    />
-                  </div>
-                </div>
-
-                <div className="space-y-4">
-                  <label className="text-[10px] font-mono font-bold uppercase tracking-[0.4em] text-text-secondary/50">
-                    Topic
-                  </label>
-                  <select
-                    name="category"
-                    disabled={status === "sending"}
-                    className="w-full bg-transparent border-b border-border-subtle py-6 text-text-primary text-xl font-display font-bold focus:border-primary focus:text-primary outline-hidden transition-all appearance-none cursor-pointer disabled:opacity-50 tracking-tight"
-                  >
-                    <option value="Not Specified">Select a topic...</option>
-                    <option value="Marketing Leadership Role">
-                      Marketing Director / Head of Marketing Role
-                    </option>
-                    <option value="Enrolment Growth">
-                      Enrolment Growth &amp; Demand Generation
-                    </option>
-                    <option value="CRM & Lifecycle">
-                      CRM &amp; Lifecycle (HubSpot / Zoho / iSAMS)
-                    </option>
-                    <option value="Behaviour-Change Campaigns">
-                      Behaviour-Change &amp; Advocacy Campaigns
-                    </option>
-                    <option value="Other">General Enquiry</option>
-                  </select>
-                </div>
-
-                <div className="space-y-4">
-                  <label className="text-[10px] font-mono font-bold uppercase tracking-[0.4em] text-text-secondary/50">
-                    Message
-                  </label>
-                  <textarea
-                    name="message"
-                    rows={4}
-                    required
-                    disabled={status === "sending"}
-                    className="w-full bg-transparent border-b border-border-subtle py-6 text-text-primary text-xl font-display font-bold focus:border-primary focus:text-primary outline-hidden transition-all resize-none disabled:opacity-50 tracking-tight"
-                    placeholder="Tell me about the role, team, or project..."
-                  ></textarea>
-                </div>
-
-                <Button
-                  type="submit"
-                  disabled={status === "sending"}
-                  className="w-full h-20 text-xs font-mono font-bold uppercase tracking-[0.4em] group/btn"
-                  icon={
-                    status === "sending" ? null : (
-                      <ArrowRight
-                        size={16}
-                        className="group-hover/btn:translate-x-2 transition-transform"
-                      />
-                    )
-                  }
-                >
-                  {status === "sending" ? "SENDING..." : "SEND MESSAGE"}
-                </Button>
-
-                <div className="flex justify-between items-center text-[8px] font-mono text-text-secondary/40 uppercase tracking-[0.3em]">
-                  <span>Direct to ydnkonline@gmail.com</span>
-                  <span>Dubai, UAE</span>
-                </div>
-              </motion.form>
-            )}
-          </AnimatePresence>
+            <div className="pt-8 border-t border-border-subtle flex flex-wrap items-center justify-between gap-4 text-[10px] font-mono text-text-secondary/60 uppercase tracking-[0.2em]">
+              <span>ydnkonline@gmail.com</span>
+              <span>Dubai, UAE</span>
+            </div>
+          </div>
         </div>
       </div>
     </Section>
